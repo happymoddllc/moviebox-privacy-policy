@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — The Movie Box</title>
+<style>
+  :root {
+    --bg: #ffffff; --fg: #1a1a1e; --muted: #5b5b66;
+    --accent: #FF5A5F; --rule: #e6e6ea; --card: #fafafb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #0E0B0D; --fg: #FFF8F3; --muted: #BBA9B2;
+            --rule: #3E3038; --card: #171215; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 2.5rem 1.25rem 4rem;
+    background: var(--bg); color: var(--fg);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .4rem; letter-spacing: -.02em; }
+  h2 { font-size: 1.15rem; margin: 2.4rem 0 .6rem; letter-spacing: -.01em; }
+  h3 { font-size: 1rem; margin: 1.4rem 0 .4rem; }
+  p, li { color: var(--fg); }
+  .sub { color: var(--muted); margin: 0 0 2rem; font-size: .95rem; }
+  .card {
+    background: var(--card); border: 1px solid var(--rule);
+    border-radius: 12px; padding: 1rem 1.25rem; margin: 1.25rem 0;
+  }
+  ul { padding-left: 1.25rem; }
+  li { margin: .35rem 0; }
+  a { color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: .93rem; }
+  th, td { text-align: left; padding: .6rem .5rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; }
+  code { background: var(--card); padding: .1rem .35rem; border-radius: 4px; font-size: .88em; }
+  hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
+  footer { color: var(--muted); font-size: .88rem; }
+</style>
+</head>
+<body>
+<main>
+
+  <h1>Privacy Policy</h1>
+  <p class="sub">
+    The Movie Box (<code>com.stream.moviebox</code>) · Last updated 28 November 2026
+  </p>
+
+  <p>
+    The Movie Box is a movie discovery and review app. This policy explains what the app stores, what it
+    sends to third parties, and the choices available to you.
+  </p>
+
+  <div class="card">
+    <strong>In short:</strong> The Movie Box has no accounts and no servers of its own. Your watchlist,
+    searches and settings stay on your device. The app does send data to Google for advertising and
+    crash reporting, and requests movie information from TMDB.
+  </div>
+
+  <h2>1. Information stored on your device</h2>
+  <p>
+    The following is saved locally and is <strong>not</strong> transmitted to us or anyone else. It
+    is removed when you uninstall the app or clear its storage.
+  </p>
+  <table>
+    <tr><th>What</th><th>Why</th></tr>
+    <tr><td>Your watchlist (movie IDs, titles, posters, ratings, dates added)</td><td>So saved movies are available, including offline</td></tr>
+    <tr><td>Recent searches</td><td>To suggest your previous searches</td></tr>
+    <tr><td>Onboarding completion</td><td>So the intro is not shown again</td></tr>
+    <tr><td>First-launch timestamp</td><td>To decide when to show the Google Play review prompt</td></tr>
+    <tr><td>Notification prompt status</td><td>So the permission is requested only once</td></tr>
+    <tr><td>Cached movie images and data</td><td>To reduce data use and loading times</td></tr>
+  </table>
+
+  <h2>2. Information collected by third parties</h2>
+  <p>
+    The Movie Box does not operate its own servers and does not collect personal information directly.
+    The services below operate inside the app under their own privacy policies.
+  </p>
+
+  <h3>Google Ad Manager / AdMob (advertising)</h3>
+  <p>
+    The app is free and supported by advertising. AdMob may collect device identifiers, approximate
+    location derived from IP address, and interaction data to serve and measure ads, including
+    personalised ads where permitted.
+  </p>
+  <ul>
+    <li>Where required by law, you are asked for advertising consent when you first open the app.</li>
+    <li>You can reset your advertising ID or opt out of ad personalisation in your device settings
+        (<em>Settings → Google → Ads</em>).</li>
+    <li><a href="https://policies.google.com/technologies/partner-sites">How Google uses data from apps that use its services</a></li>
+  </ul>
+
+  <h3>Firebase Analytics and Crashlytics (Google)</h3>
+  <ul>
+    <li><strong>Analytics</strong> records anonymous usage events, such as which screens are opened,
+        to understand how the app is used. It is not linked to a name or email, because the app has
+        no accounts.</li>
+    <li><strong>Crashlytics</strong> sends a report when the app crashes, containing the error, the
+        device model, and the OS version. This is used only to diagnose and fix faults.</li>
+    <li><a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a></li>
+  </ul>
+
+  <h3>TMDB (The Movie Database)</h3>
+  <p>
+    Movie information, artwork, cast details and reviews are requested from the TMDB API. Those
+    requests include your IP address, as any internet request does. The Movie Box does not send TMDB any
+    information about you, your watchlist, or your searches beyond the search term itself.
+  </p>
+  <p>
+    This product uses the TMDB API but is not endorsed or certified by TMDB.
+    <a href="https://www.themoviedb.org/privacy-policy">TMDB privacy policy</a>
+  </p>
+
+  <h3>Google Play (in-app review)</h3>
+  <p>
+    The app may ask Google Play to display its standard review prompt. Google controls whether the
+    prompt appears; The Movie Box is not told what you rate or write.
+  </p>
+
+  <h2>3. Permissions</h2>
+  <table>
+    <tr><th>Permission</th><th>Purpose</th></tr>
+    <tr><td>Internet / network state</td><td>To load movie data, images and ads</td></tr>
+    <tr><td>Notifications</td><td>Optional. To tell you about new releases, reviews and watchlist reminders. The app works fully without it, and it is only ever requested once.</td></tr>
+  </table>
+
+  <h2>4. Your choices</h2>
+  <ul>
+    <li><strong>Notifications</strong> — turn on or off at any time in your device's app settings.</li>
+    <li><strong>Ad personalisation</strong> — adjust in <em>Settings → Google → Ads</em>, or reset your advertising ID.</li>
+    <li><strong>Stored data</strong> — clearing the app's storage or uninstalling removes your watchlist, searches and settings permanently.</li>
+  </ul>
+
+  <h2>5. Children</h2>
+  <p>
+    The Movie Box is not directed at children under 13 and does not knowingly collect information from
+    them. Movie information comes from TMDB and may include titles intended for adult audiences.
+  </p>
+
+  <h2>6. Data retention and security</h2>
+  <p>
+    Data stored on your device remains until you delete it. Data held by Google and TMDB is retained
+    under their own policies. Because The Movie Box has no account system and no server, there is no
+    profile of you for us to store, expose, or be asked to delete.
+  </p>
+
+  <h2>7. Streaming</h2>
+  <p>
+    The Movie Box is a discovery and review app. It does not host, stream or provide films. The
+    <em>Watch</em> button opens a film's trailer, which may play in the YouTube app.
+  </p>
+
+  <h2>8. Changes to this policy</h2>
+  <p>
+    This policy may be updated as the app develops. The date at the top of the page shows when it
+    last changed. Material changes will be reflected in the app's store listing.
+  </p>
+
+  <h2>9. Contact</h2>
+  <p>
+    Questions about this policy or your data can be sent to
+    <a href="mailto:devnexatechai@gmail.com">devnexatechai@gmail.com</a>.
+  </p>
+
+  <hr>
+  <footer>
+    The Movie Box · <code>com.stream.moviebox</code> · This product uses the TMDB API but is not endorsed or
+    certified by TMDB.
+  </footer>
+
+</main>
+</body>
+</html>
